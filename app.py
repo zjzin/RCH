@@ -47,7 +47,7 @@ if st.button("Generate Excel File", type="primary"):
                 TOTALS = p.concat(TOTALS, ignore_index=True)
                 st.success("Processing completed!")
                 st.subheader("Total summary")
-                st.dataframe(TOTALS.iloc[:, -4:].to_numpy())
+                st.dataframe(TOTALS.iloc[:, -4:])
                 st.subheader("Sum of all totals")
                 st.dataframe(TOTALS.iloc[1:, -4:].sum().to_numpy().reshape(1, -1))
                 
